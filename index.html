@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Tulip Land — Discover the Land of Tulips" data-es="Tulip Land — Descubre la tierra de los tulipanes">Tulip Land — Descubre la tierra de los tulipanes</title>
+<meta name="description" content="Tulip Land: historia, cultura y guía de viaje sobre los tulipanes de los Países Bajos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="images/tulip.svg">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/fase4.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido" data-en="Skip to main content" data-es="Saltar al contenido principal">Saltar al contenido principal</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="dot" aria-hidden="true">●</span> Tulip Land</a>
+    <nav class="main-nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-en="Home" data-es="Inicio">Inicio</a></li>
+        <li><a href="historia.html" data-en="History" data-es="Historia">Historia</a></li>
+        <li class="has-submenu">
+          <a href="visita.html" data-en="Visit" data-es="Visita">Visita</a>
+          <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-visita" aria-label="Mostrar submenú de Visita" data-aria-en="Show Visit submenu" data-aria-es="Mostrar submenú de Visita"></button>
+          <ul class="submenu" id="submenu-visita">
+            <li><a href="visita.html#horarios" data-en="Opening hours" data-es="Horarios">Horarios</a></li>
+            <li><a href="visita.html#como-llegar" data-en="Getting there" data-es="Cómo llegar">Cómo llegar</a></li>
+            <li><a href="visita.html#entradas" data-en="Tickets" data-es="Entradas">Entradas</a></li>
+          </ul>
+        </li>
+        <li><a href="contacto.html" data-en="Contact" data-es="Contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Selector de idioma / Language selector">
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <div class="saludo" id="saludo" role="status" data-periodo="manana">
+    <div class="wrap">
+      <span class="saludo-marca" aria-hidden="true"></span>
+      <p><strong class="saludo-saludo">Hola</strong> <span class="saludo-texto">Bienvenido a Tulip Land: descubre la tierra de los tulipanes.</span></p>
+    </div>
+  </div>
+
+  <section class="hero no-border">
+    <div class="hero-grid">
+      <div class="hero-media" role="img" aria-label="Ilustración plana de un campo de tulipanes en tonos naranja, rosa, verde y azul Delft">
+        <div class="hero-panels">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow-note" data-en="Netherlands · Cultural tourism" data-es="Países Bajos · Turismo cultural">Países Bajos · Turismo cultural</p>
+        <h1 data-en="Discover the Land of Tulips" data-es="Descubre la Tierra de los Tulipanes">Descubre la Tierra de los Tulipanes</h1>
+        <p data-en="From the 17th-century Tulip Mania to today's blooming fields of Keukenhof and Lisse: explore the history, culture and travel tips behind the Netherlands' most iconic flower." data-es="Desde la Tulipomanía del siglo XVII hasta los campos floridos de Keukenhof y Lisse hoy: explora la historia, la cultura y los consejos de viaje detrás de la flor más icónica de los Países Bajos.">Desde la Tulipomanía del siglo XVII hasta los campos floridos de Keukenhof y Lisse hoy: explora la historia, la cultura y los consejos de viaje detrás de la flor más icónica de los Países Bajos.</p>
+        <a class="btn primary" href="visita.html" data-en="Plan your visit →" data-es="Planifica tu visita →">Planifica tu visita →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad no-border" aria-labelledby="galeria">
+    <div class="wrap">
+      <h2 id="galeria" data-en="Tulip Land gallery" data-es="Galería de Tulip Land">Galería de Tulip Land</h2>
+      <div class="slider" role="group" aria-label="Galería de imágenes" data-aria-en="Image gallery" data-aria-es="Galería de imágenes">
+        <div class="slider-viewport">
+          <figure class="slide is-active">
+            <img src="images/slide-campo.svg" alt="Ilustración de campos de tulipanes en filas de colores que se alejan hacia el horizonte" data-alt-en="Illustration of tulip fields in colourful rows stretching to the horizon" data-alt-es="Ilustración de campos de tulipanes en filas de colores que se alejan hacia el horizonte">
+            <figcaption data-en="Tulip fields in Lisse" data-es="Campos de tulipanes en Lisse">Campos de tulipanes en Lisse</figcaption>
+          </figure>
+          <figure class="slide" aria-hidden="true">
+            <img src="images/slide-molino.svg" alt="Ilustración de un molino de viento rodeado de tulipanes" data-alt-en="Illustration of a windmill surrounded by tulips" data-alt-es="Ilustración de un molino de viento rodeado de tulipanes">
+            <figcaption data-en="Windmills of the Dutch countryside" data-es="Molinos del campo neerlandés">Molinos del campo neerlandés</figcaption>
+          </figure>
+          <figure class="slide" aria-hidden="true">
+            <img src="images/slide-canal.svg" alt="Ilustración de casas de canal de Ámsterdam reflejadas en el agua" data-alt-en="Illustration of Amsterdam canal houses reflected in the water" data-alt-es="Ilustración de casas de canal de Ámsterdam reflejadas en el agua">
+            <figcaption data-en="Amsterdam canal houses" data-es="Casas de los canales de Ámsterdam">Casas de los canales de Ámsterdam</figcaption>
+          </figure>
+        </div>
+        <div class="slider-controls">
+          <button type="button" class="slider-prev" aria-label="Imagen anterior" data-aria-en="Previous image" data-aria-es="Imagen anterior"><span class="slider-arrow" aria-hidden="true">&#8249;</span></button>
+          <button type="button" class="slider-pause">Pausar</button>
+          <button type="button" class="slider-next" aria-label="Imagen siguiente" data-aria-en="Next image" data-aria-es="Imagen siguiente"><span class="slider-arrow" aria-hidden="true">&#8250;</span></button>
+          <div class="slider-dots">
+            <button type="button" class="slider-dot" aria-label="Ir a la imagen 1" data-aria-en="Go to image 1" data-aria-es="Ir a la imagen 1"></button>
+            <button type="button" class="slider-dot" aria-label="Ir a la imagen 2" data-aria-en="Go to image 2" data-aria-es="Ir a la imagen 2"></button>
+            <button type="button" class="slider-dot" aria-label="Ir a la imagen 3" data-aria-en="Go to image 3" data-aria-es="Ir a la imagen 3"></button>
+          </div>
+        </div>
+        <p class="slider-live visually-hidden" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad no-border" aria-labelledby="explora">
+    <div class="wrap">
+      <h2 id="explora" data-en="Start exploring" data-es="Empieza a explorar">Empieza a explorar</h2>
+    </div>
+    <div class="card-row wrap framed">
+      <article class="card">
+        <img class="icon" src="images/windmill.svg" alt="" aria-hidden="true">
+        <h3><a href="historia.html" data-en="History of Tulip Mania" data-es="Historia de la Tulipomanía">Historia de la Tulipomanía</a></h3>
+        <p data-en="How a single bulb became a national symbol and an economic phenomenon in the 1600s." data-es="Cómo un simple bulbo se convirtió en símbolo nacional y en fenómeno económico en el siglo XVII.">Cómo un simple bulbo se convirtió en símbolo nacional y en fenómeno económico en el siglo XVII.</p>
+      </article>
+      <article class="card">
+        <img class="icon" src="images/compass.svg" alt="" aria-hidden="true">
+        <h3><a href="visita.html" data-en="Getting to Keukenhof" data-es="Cómo llegar a Keukenhof">Cómo llegar a Keukenhof</a></h3>
+        <p data-en="Routes, hours and tips for visiting the world-famous tulip gardens." data-es="Rutas, horarios y consejos para visitar los jardines de tulipanes más famosos del mundo.">Rutas, horarios y consejos para visitar los jardines de tulipanes más famosos del mundo.</p>
+      </article>
+      <article class="card">
+        <img class="icon" src="images/tulip.svg" alt="" aria-hidden="true">
+        <h3 data-en="Bloom season: March – May" data-es="Temporada de floración: marzo – mayo">Temporada de floración: marzo – mayo</h3>
+        <p data-en="Fields reach peak colour in April. Plan your trip around the season for the best views." data-es="Los campos alcanzan su máximo color en abril. Planea tu viaje según la temporada para las mejores vistas.">Los campos alcanzan su máximo color en abril. Planea tu viaje según la temporada para las mejores vistas.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="facts-strip no-border" aria-label="Datos rápidos">
+    <div class="wrap">
+      <span data-en="7 million bulbs planted yearly" data-es="7 millones de bulbos plantados al año">7 millones de bulbos plantados al año</span>
+      <span data-en="Keukenhof open 8 weeks a year" data-es="Keukenhof abierto 8 semanas al año">Keukenhof abierto 8 semanas al año</span>
+      <span data-en="Bloemencorso flower parade" data-es="Bloemencorso: desfile floral">Bloemencorso: desfile floral</span>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2 class="footer-title" data-en="About the site" data-es="Sobre el sitio">Sobre el sitio</h2>
+      <p data-en="Tulip Land is an academic project for the Web Programming course (UNAD), presenting the Netherlands' tulip culture to an international audience." data-es="Tulip Land es un proyecto académico del curso Programación Web (UNAD), que presenta la cultura del tulipán de los Países Bajos a una audiencia internacional.">Tulip Land es un proyecto académico del curso Programación Web (UNAD), que presenta la cultura del tulipán de los Países Bajos a una audiencia internacional.</p>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Useful links" data-es="Enlaces útiles">Enlaces útiles</h2>
+      <ul>
+        <li><a href="https://keukenhof.nl" data-en="Keukenhof gardens" data-es="Jardín de Keukenhof">Jardín de Keukenhof</a></li>
+        <li><a href="https://www.holland.com" data-en="Netherlands tourism board" data-es="Turismo de los Países Bajos">Turismo de los Países Bajos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Social" data-es="Redes sociales">Redes sociales</h2>
+      <ul>
+        <li><a href="https://www.instagram.com/" data-en="Instagram" data-es="Instagram">Instagram</a></li>
+        <li><a href="https://www.pinterest.com/" data-en="Pinterest" data-es="Pinterest">Pinterest</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Language" data-es="Idioma">Idioma</h2>
+      <div class="lang-toggle" role="group" aria-label="Selector de idioma / Language selector">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/saludo.js"></script>
+</body>
+</html>

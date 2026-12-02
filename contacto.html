@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Contact — Tulip Land" data-es="Contacto — Tulip Land">Contacto — Tulip Land</title>
+<meta name="description" content="Contáctanos para más información sobre visitas y colaboraciones de Tulip Land.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="images/tulip.svg">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/fase4.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido" data-en="Skip to main content" data-es="Saltar al contenido principal">Saltar al contenido principal</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="dot" aria-hidden="true">●</span> Tulip Land</a>
+    <nav class="main-nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" data-en="Home" data-es="Inicio">Inicio</a></li>
+        <li><a href="historia.html" data-en="History" data-es="Historia">Historia</a></li>
+        <li class="has-submenu">
+          <a href="visita.html" data-en="Visit" data-es="Visita">Visita</a>
+          <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-visita" aria-label="Mostrar submenú de Visita" data-aria-en="Show Visit submenu" data-aria-es="Mostrar submenú de Visita"></button>
+          <ul class="submenu" id="submenu-visita">
+            <li><a href="visita.html#horarios" data-en="Opening hours" data-es="Horarios">Horarios</a></li>
+            <li><a href="visita.html#como-llegar" data-en="Getting there" data-es="Cómo llegar">Cómo llegar</a></li>
+            <li><a href="visita.html#entradas" data-en="Tickets" data-es="Entradas">Entradas</a></li>
+          </ul>
+        </li>
+        <li><a href="contacto.html" aria-current="page" data-en="Contact" data-es="Contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Selector de idioma / Language selector">
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+  <nav class="wrap breadcrumb" aria-label="Ruta de navegación">
+    <a href="index.html" data-en="Home" data-es="Inicio">Inicio</a> &gt;
+    <span data-en="Contact" data-es="Contacto">Contacto</span>
+  </nav>
+
+  <section class="no-border">
+    <div class="wrap page-title">
+      <h1 data-en="Get in touch" data-es="Ponte en contacto">Ponte en contacto</h1>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-form">
+        <form aria-label="Formulario de contacto" onsubmit="return false;">
+          <div class="field">
+            <label for="nombre"><span data-en="Full name" data-es="Nombre completo">Nombre completo</span> <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email"><span data-en="Email" data-es="Correo electrónico">Correo electrónico</span> <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="asunto" data-en="Subject" data-es="Asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto">
+          </div>
+          <div class="field">
+            <label for="mensaje"><span data-en="Message" data-es="Mensaje">Mensaje</span> <span class="required" aria-hidden="true">*</span></label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+          </div>
+          <p class="form-note" data-en="* Required fields." data-es="* Campos obligatorios.">* Campos obligatorios.</p>
+          <button type="submit" class="btn primary" data-en="Send message" data-es="Enviar mensaje">Enviar mensaje</button>
+        </form>
+      </div>
+      <div class="contact-info">
+        <h2 data-en="Other ways to reach us" data-es="Otras formas de contactarnos">Otras formas de contactarnos</h2>
+        <p data-en="This is an academic prototype built for the Web Programming course. The form above does not send real messages." data-es="Este es un prototipo académico construido para el curso Programación Web. El formulario anterior no envía mensajes reales.">Este es un prototipo académico construido para el curso Programación Web. El formulario anterior no envía mensajes reales.</p>
+        <ul class="plain-list">
+          <li data-en="Email: hello@tulipland.example" data-es="Correo: hola@tulipland.example">Correo: hola@tulipland.example</li>
+          <li data-en="Response time: 2-3 business days" data-es="Tiempo de respuesta: 2-3 días hábiles">Tiempo de respuesta: 2-3 días hábiles</li>
+        </ul>
+        <img src="images/canal.svg" alt="" aria-hidden="true" class="deco-img">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2 class="footer-title" data-en="About the site" data-es="Sobre el sitio">Sobre el sitio</h2>
+      <p data-en="Tulip Land is an academic project for the Web Programming course (UNAD)." data-es="Tulip Land es un proyecto académico del curso Programación Web (UNAD).">Tulip Land es un proyecto académico del curso Programación Web (UNAD).</p>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Useful links" data-es="Enlaces útiles">Enlaces útiles</h2>
+      <ul>
+        <li><a href="https://keukenhof.nl" data-en="Keukenhof gardens" data-es="Jardín de Keukenhof">Jardín de Keukenhof</a></li>
+        <li><a href="https://www.holland.com" data-en="Netherlands tourism board" data-es="Turismo de los Países Bajos">Turismo de los Países Bajos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Social" data-es="Redes sociales">Redes sociales</h2>
+      <ul>
+        <li><a href="https://www.instagram.com/" data-en="Instagram" data-es="Instagram">Instagram</a></li>
+        <li><a href="https://www.pinterest.com/" data-en="Pinterest" data-es="Pinterest">Pinterest</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title" data-en="Language" data-es="Idioma">Idioma</h2>
+      <div class="lang-toggle" role="group" aria-label="Selector de idioma / Language selector">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
